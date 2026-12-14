@@ -1,0 +1,1 @@
+面向 OPPO PGIM10（ColorOS 14 / Android 14）的 FaceBiometricFix 适配：修正普通应用 BiometricPrompt 预检中的人脸强度判定。
